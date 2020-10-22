@@ -25,7 +25,7 @@ You *might* need to run `source $HOME/.cargo/env` in new terminals on some OSe/e
 cd /tmp
 cargo new yo
 tree
-cd 
+cd yo
 cargo run
 # compile and run your program
 

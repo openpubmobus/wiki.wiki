@@ -26,8 +26,7 @@ cd /tmp
 cargo new yo
 tree
 cd yo
-cargo run
-# compile and run your program
+cargo run # compiles and runs your program
 
 cargo build --release
 ls -lh target/release/yo
@@ -35,5 +34,7 @@ ls -lh target/release/yo
 
 # cargo creates the required git files by default:
 git status
+
+rm -rf yo # if you like
 ```
 Note: If you wonder why this work, `cargo new` sets up your project with the minimum required to create a small working binary, a "hello world".

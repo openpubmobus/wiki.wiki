@@ -38,3 +38,30 @@ ls -lh target/release/yo
 git status
 ```
 Note: If you wonder why this works, `cargo new` sets up your project with the minimum required to create a small working binary, a "hello world".
+
+# Editors / IDEs
+## vim
+There are different options, this is probably one of the highest friction/useful ratio setup:
+1. Install rust-analyser manually https://rust-analyzer.github.io/manual.html#rust-analyzer-language-server-binary
+2. Add the following to your ~/.vimrc, note:
+    1. If you already use vim-plug, you won't need the `call...begin/end` lines
+    1. If you already use ALE, you might already have some of the config
+    1. The nmap bindings are just mine, which ones you use has no relevance to functionalities
+    1. There is more to ALE, find definitions, find references etc...
+```
+" ALE
+let g:ale_completion_enabled = 1 
+let g:ale_linters = {'rust': ['analyzer', 'cargo']}
+let g:ale_fixers = {'rust': ['rustfmt']}
+let g:ale_rust_cargo_use_clippy = 1 
+" /ALE
+" .../...
+call plug#begin('~/.vim/plugged')
+Plug 'dense-analysis/ale'
+call plug#end()
+" .../...
+nmap <silent> <C-f> <Plug>(ale_fix)
+nmap <silent> <C-l> <Plug>(ale_lint)
+nmap <silent> <C-k> <Plug>(ale_previous_wrap)
+nmap <silent> <C-j> <Plug>(ale_next_wrap)
+```

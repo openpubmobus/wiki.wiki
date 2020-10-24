@@ -39,6 +39,10 @@ git status
 ```
 Note: If you wonder why this works, `cargo new` sets up your project with the minimum required to create a small working binary, a "hello world".
 
+# Other tools
+* `cargo install cargo-edit`: To add/rm dependencies without having to edit Cargo.toml (like npm). It makes a big difference early in a project, no need to lookup the cargo.toml syntax.
+
+
 # Editors / IDEs
 ## vim
 There are different options, this is probably one of the highest friction/useful ratio setup:

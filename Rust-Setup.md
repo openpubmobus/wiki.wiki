@@ -75,6 +75,21 @@ nmap <silent> <C-j> <Plug>(ale_next_wrap)
 Search and add the following extensions:
 * Rust
 * rust-analyser
+
+
+
 ### Run from menu
 I lost patience, I'm happy to run it from the terminal directly, but:
 https://stackoverflow.com/questions/46885292/how-to-launch-a-rust-application-from-visual-studio-code
+
+## Intellij IDEA
+Install the plugin: https://intellij-rust.github.io/docs/quick-start.html  
+File ➞ Settings/Preferences ➞ Plugins ➞ Rust
+
+# Check your config
+To check that your editor/IDE is set properly and recognize errors, add the following two lines to your hello world:
+```
+  let x =3;
+  x += 4;
+```
+By default, Rust variables are immutable, therefore, therefore above code is not valid, your editor should point this out. Both VSCode and IDEA are able to fix it. Also, note for some type of errors, rust-analyser works from files, and you will need to save your code after you fix errors in vim, or in VSCode if you have configure it not to save automatically.

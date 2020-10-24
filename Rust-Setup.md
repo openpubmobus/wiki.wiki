@@ -69,3 +69,12 @@ nmap <silent> <C-l> <Plug>(ale_lint)
 nmap <silent> <C-k> <Plug>(ale_previous_wrap)
 nmap <silent> <C-j> <Plug>(ale_next_wrap)
 ```
+
+## VSCode
+### Extensions
+Search and add the following extensions:
+* Rust
+* rust-analyser
+### Run from menu
+I lost patience, I'm happy to run it from the terminal directly, but:
+https://stackoverflow.com/questions/46885292/how-to-launch-a-rust-application-from-visual-studio-code
